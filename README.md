@@ -1,5 +1,7 @@
 # Card market analyst
 
+**Live page:** https://card-market-analyst.vercel.app
+
 What did RBI's card ban really cost Kotak, and can the same method watch every bank every month?
 
 **Finding.** Kotak ended the 2024-25 ban up to 17 lakh credit cards (25%) below its estimated path, the most unusual gap of 13 banks. Its spending gap (8%) is not proven. The result leans on leaving out RBL Bank, which ended its card tie-up with Bajaj Finance during the ban; put RBL back and the gap is 21%, second of 16.
