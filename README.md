@@ -34,6 +34,7 @@ cd site && python3 -m http.server          # open the page
 | `src/auto_impact.py` | The same study after any alert, with the start month and comparison banks chosen by rule |
 | `src/monthly.py`, `src/events.csv` | One month end to end, matched to public events |
 | `evidence/cases.json` | Seven alerts searched and read by Claude, with sources |
+| `evidence/ai_results.json` | The recorded AI test results |
 | `src/evaluate.py` | Documented events, 600 planted errors, alert load |
 | `src/calibrate.py`, `src/followup.py` | False "clear" rate, planted losses, and whether alerts still hold after three months |
 | `src/scorecard.py`, `log/` | Live scorecard: every new month written down before the answer is known |
@@ -46,12 +47,13 @@ cd site && python3 -m http.server          # open the page
 - "New cards stopped" still held three months later in 29 of 35 alerts, against 33% for an ordinary bank-month.
 - A single bank's drop used to be labelled "unused cards closed". That was no better than chance, so it is now "cause unclear".
 - The impact study says "clear" for 28 of 300 bank-dates with no known event, and calls a planted 20% loss clear only 18 times in 40. "Not proven" does not mean nothing happened.
+- Claude named the right cause in 47 of 54 blinded answers, with no false alarm in 15 quiet-month answers. Clean data and checks did not raise its score (16, 15 and 16 of 18). Searching the web, it found the documented reason in 8 of 8 widely reported events and claimed nothing in 8 of 8 months with no alert.
 - One-digit typos mostly get through (12 of 100 caught).
 
 ## Limits
 - An alert picks a bank because it looks odd, so a high rank partly proves itself. Only a public event that fixes the date can turn a result into "likely effect".
 - `events.csv` is kept by hand. The page's search needs a person to accept what it finds.
-- The two AI tests only have a result once someone runs them on the page in Claude.
+- Each AI test was run once (28 December 2026), so another run could score differently.
 - RBI counts cards, not customers.
 
 Data: Reserve Bank of India, bank-wise ATM/POS/card statistics.

@@ -1,0 +1,143 @@
+{
+ "run": "2026-12-28",
+ "note": "One run on the page in Claude, pasted back by the project owner. All 54 one-month changes were scored right. Source links were not in the paste.",
+ "cause": {
+  "1raw": "inactive_cleanup",
+  "1clean": "nothing_unusual",
+  "1checked": "growth_stall",
+  "2raw": "inactive_cleanup",
+  "2clean": "growth_stall",
+  "2checked": "growth_stall",
+  "3raw": "growth_stall",
+  "3clean": "growth_stall",
+  "3checked": "growth_stall",
+  "4raw": "inactive_cleanup",
+  "4clean": "inactive_cleanup",
+  "4checked": "inactive_cleanup",
+  "5raw": "inactive_cleanup",
+  "5clean": "inactive_cleanup",
+  "5checked": "inactive_cleanup",
+  "6raw": "transfer",
+  "6clean": "transfer",
+  "6checked": "transfer",
+  "7raw": "transfer",
+  "7clean": "data_error",
+  "7checked": "data_error",
+  "8raw": "data_error",
+  "8clean": "data_error",
+  "8checked": "data_error",
+  "9raw": "data_error",
+  "9clean": "inactive_cleanup",
+  "9checked": "inactive_cleanup",
+  "10raw": "data_error",
+  "10clean": "data_error",
+  "10checked": "data_error",
+  "11raw": "data_error",
+  "11clean": "data_error",
+  "11checked": "data_error",
+  "12raw": "data_error",
+  "12clean": "data_error",
+  "12checked": "data_error",
+  "13raw": "data_error",
+  "13clean": "data_error",
+  "13checked": "data_error",
+  "14raw": "nothing_unusual",
+  "14clean": "nothing_unusual",
+  "14checked": "nothing_unusual",
+  "15raw": "nothing_unusual",
+  "15clean": "nothing_unusual",
+  "15checked": "nothing_unusual",
+  "16raw": "nothing_unusual",
+  "16clean": "nothing_unusual",
+  "16checked": "nothing_unusual",
+  "17raw": "nothing_unusual",
+  "17clean": "nothing_unusual",
+  "17checked": "nothing_unusual",
+  "18raw": "nothing_unusual",
+  "18clean": "nothing_unusual",
+  "18checked": "nothing_unusual"
+ },
+ "number_right": 54,
+ "investigator": {
+  "HDFC Bank2021-02": {
+   "verdict": "supported",
+   "date": "2020-12",
+   "finding": "On 2 Dec 2020 the RBI ordered HDFC Bank to temporarily stop sourcing new credit card customers, after repeated outages. The bank's outstanding cards then fell by about 189,000 between Nov 2020 and Feb 2021, while the other major issuers grew."
+  },
+  "Kotak Mahindra Bank2024-07": {
+   "verdict": "supported",
+   "date": "2024-04",
+   "finding": "On 24 April 2024 the RBI ordered Kotak Mahindra Bank to stop issuing fresh credit cards, effective immediately, because of IT risk and governance failures. With no new cards coming in, the card base shrank month after month, which fits the falls in May–Jul 2024 and the lag behind large banks that are still growing."
+  },
+  "South Indian Bank2024-08": {
+   "verdict": "supported",
+   "date": "2024-03",
+   "finding": "In March 2024 the RBI told South Indian Bank to stop adding new customers to its co-branded credit cards, and the bank agreed. Its CEO said in May 2024 that no new cards were being originated, which fits the shrinking card count, the \"on watch since May\" flag and the 3-month decline through Aug 2024."
+  },
+  "HDFC Bank2022-08": {
+   "verdict": "supported",
+   "date": "2022-07",
+   "finding": "RBI's Master Direction on credit and debit cards took effect on 1 July 2022 and applies to all card issuers. It requires closing cards that have been unused for over a year. HDFC Bank said it began the exercise in July and closed the inactive cards in August 2022, and its card base fell 8.47% from 17.94 million to 16.42 million."
+  },
+  "Axis Bank2022-08": {
+   "verdict": "supported",
+   "date": "2022-07",
+   "finding": "RBI's Master Direction on credit and debit cards, dated 21 April 2022, took effect on 1 July 2022 and applied to all card issuers. Under it, cards unused for more than a year had to be closed after 30 days' notice unless the holder consented to keep them. Axis Bank's own FAQ confirms this, and press coverage of the August 2022 data ties the sharp Axis and HDFC card drops to these closures. Axis's cards fell 10.6%, from 9.93 million to 8.87 million."
+  },
+  "Citibank2023-03": {
+   "verdict": "supported",
+   "date": "2023-03",
+   "finding": "Axis Bank completed its purchase of Citibank India's consumer business, including the credit card portfolio, effective 1 March 2023. Business Standard's report on the March RBI data says Axis Bank's 2.34 million card gain came as Citibank's card portfolio was subsumed by the bank. That matches the size and direction of the Citi loss and the Axis gain."
+  },
+  "Bank of Baroda2019-04": {
+   "verdict": "supported",
+   "date": "2019-04",
+   "finding": "Vijaya Bank and Dena Bank were amalgamated into Bank of Baroda with effect from 1 April 2019. This fits Vijaya Bank's card book (64,116 cards) leaving the file in April 2019 as Bank of Baroda's count rose by 74,659."
+  },
+  "Union Bank of India2020-04": {
+   "verdict": "supported",
+   "date": "2020-04",
+   "finding": "Andhra Bank and Corporation Bank were amalgamated into Union Bank of India on 1 April 2020, so their credit card portfolios moved onto Union Bank's books. Union Bank's gain of 4,12,561 cards is in the same direction as the drop at the merged banks, and the merger also took Syndicate Bank and United Bank of India off the RBI file when they merged into Canara Bank and Punjab National Bank."
+  },
+  "State Bank of India2023-10": {
+   "verdict": "none",
+   "date": "",
+   "finding": "I found no dated event from Nov 2022 to Oct 2023 that explains why SBI's card growth slowed to +1.1% from its usual +1.6%. The Reliance SBI Card launch on Oct 31, 2023 would push growth up, not down, and came at the very end of the month."
+  },
+  "IndusInd Bank2021-08": {
+   "verdict": "none",
+   "date": "",
+   "finding": "I found no dated event that explains IndusInd's Aug 2021 card count. The +1.7% month is only 0.2 points above its usual +1.5%, so it looks normal."
+  },
+  "Canara Bank2026-08": {
+   "verdict": "none",
+   "date": "",
+   "finding": "I ran five searches on RBI orders, card tie-ups, closures, mergers and sales, new card launches, and KYC blocks. None found an event dated September 2025 to August 2026 that names Canara Bank and fits an 8% one-month rise in cards. The only RBI actions I found were a June 2026 KYC penalty of Rs 41.80 lakh and a small penalty for delayed currency-chest reporting. Both were fines, with no card-related restriction."
+  },
+  "Kotak Mahindra Bank2022-10": {
+   "verdict": "none",
+   "date": "",
+   "finding": "Kotak's +5.1% is barely above its usual +4.8%, so the month looks normal. I found no Kotak-specific event from Nov 2021 to Oct 2022 that explains it. The RBI order barring new Kotak cards was dated April 2024, and the METRO Kotak card launched in Dec 2022, so both fall outside the window."
+  },
+  "Axis Bank2025-11": {
+   "verdict": "none",
+   "date": "",
+   "finding": "Axis Bank's +0.4% card growth in Nov 2025 is close to its usual +0.5%, so the month looks normal. The searches found no dated event in the 12 months to Nov 2025 that would explain a change, such as an RBI order on Axis, a tie-up that started or ended, a merger or sale, or a KYC block."
+  },
+  "Citibank2020-07": {
+   "verdict": "none",
+   "date": "",
+   "finding": "I found no event dated from Aug 2019 to Jul 2020 that names Citibank India, or applied to all card issuers, and would explain a card count in July 2020 that fell 0.1% instead of rising 0.2%. The RBI's January 2020 card-security circular, which took effect on 16 March 2020, only disabled online, contactless and international use on existing cards. It did not close any cards."
+  },
+  "American Express2024-09": {
+   "verdict": "none",
+   "date": "",
+   "finding": "I found no event dated Oct 2023 to Sep 2024 that explains a 1.0% monthly rise in Amex India's card count. The RBI network-choice circular took effect on 6 Sep 2024, but it excluded Amex because Amex issues on its own network."
+  },
+  "ICICI Bank2026-04": {
+   "verdict": "none",
+   "date": "",
+   "finding": "I found no dated event in the 12 months to Apr 2026 that explains ICICI Bank's April card growth. Reports say the bank added 1,51,823 cards, taking its base to 1.92 crore from 1.90 crore, and describe it as ordinary competition for market share. I found no RBI order against the bank, no tie-up that started or ended in that window, and no mass closure, merger or KYC block."
+  }
+ }
+}

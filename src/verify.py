@@ -42,4 +42,9 @@ al={(m['month'],x['bank']) for m in R for x in m['alerts']}; ok('every investiga
 ok('events in time order with an end after the start',all(e['date']<=e['end'] for e in csv.DictReader(open(B+'/src/events.csv',encoding='utf-8'))))
 L=D['live']['rows']; live=[m['month'] for m in R if m['month']>='2026-11']; ok('scorecard covers every live month',{x['month'] for x in L}==set(live)); ok('live rows match a known rule version',{x['rules'] for x in L}<={x['rules'] for x in D['live']['rules']})
 ok('no typed-in month count on the page',not re.search(r'118 month|118 of RBI|7,139',H))
+X=D['ai']; W={c['id']:c for c in CA} if 'CA' in globals() else {c['id']:c for c in json.load(open(B+'/site/cases.json',encoding='utf-8'))}
+hit=lambda ks,f=lambda c:True:sum(X['cause'][f'{i}{k}']==c['truth'] for i,c in W.items() if f(c) for k in ks)
+ok('AI test: 16, 15, 16 of 18 and 47 of 54',(hit(['raw']),hit(['clean']),hit(['checked']),hit(['raw','clean','checked']))==(16,15,16,47))
+ok('AI test: quiet 15 of 15, planted 12 of 12',(hit(['raw','clean','checked'],lambda c:c['source']=='quiet month'),hit(['raw','clean','checked'],lambda c:c['source'].startswith('planted')))==(15,12))
+J=X['investigator']; ok('investigator 16 of 16',sum((J[t['bank']+t['month']]['verdict']=='supported' and t['lo']<=J[t['bank']+t['month']]['date']<=t['hi']) if t['lo'] else J[t['bank']+t['month']]['verdict']=='none' for t in D['itest'])==16)
 print(n,'checks passed')
