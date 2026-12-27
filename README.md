@@ -40,7 +40,8 @@ cd site && python3 -m http.server          # open the page
 | `src/scorecard.py`, `log/` | Live scorecard: every new month written down before the answer is known |
 | `src/ai_cases.py` | 18 blinded AI test cases in 3 versions |
 | `src/verify.py` | Rechecks the claims on the page, many straight from the raw files |
-| `site/`, `memo/` | The page and the two-page memo |
+| `site/` | The page: Kotak study, monthly monitor, and how it was tested |
+| `memo/` | The two-page memo, also served as `site/memo.pdf` |
 
 ## How good is it?
 - 8 of 13 documented events caught. Four of the 13 shaped the rules and the full alert list had been seen, so this is a check, not a blind test. The live scorecard is the blind test.
