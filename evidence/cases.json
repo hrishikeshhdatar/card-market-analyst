@@ -1,0 +1,131 @@
+{
+ "searched": "2026-12-27",
+ "how": "Seven alerts searched and read by Claude while this project was built. Each event is dated before the change it explains.",
+ "cases": [
+  {
+   "bank": "SBM Bank",
+   "month": "2023-04",
+   "verdict": "supported",
+   "event_date": "2023-03-31",
+   "finding": "The bank blocked cards issued with its fintech partners over KYC problems. The drop was real, so the detector’s “likely file error” was wrong.",
+   "against": "The bank said only a few thousand users got KYC notices, which does not explain the full size of the drop.",
+   "sources": [
+    {
+     "title": "Inc42: SBM Bank India’s fintech partners in a fix",
+     "url": "https://inc42.com/buzz/sbm-bank-indias-fintech-partners-in-a-fix-over-kyc-notice",
+     "date": "2023-04"
+    },
+    {
+     "title": "Outlook: SBM Bank India blocks credit cards offered with fintechs",
+     "url": "https://startup.outlookindia.com/sector/fintech/sbm-bank-india-blocks-fintech-partnered-credit-cards-following-rbi-directive-news-7963",
+     "date": "2023-04"
+    }
+   ]
+  },
+  {
+   "bank": "RBL Bank",
+   "month": "2024-12",
+   "verdict": "supported",
+   "event_date": "2024-11-29",
+   "finding": "It stopped issuing cards with Bajaj Finance, the source of about 34 lakh of its 52 lakh cards. New cards from the tie-up had already fallen from 1.26 lakh in September 2023 to 37,000 a year later.",
+   "against": "Cards were already falling from August 2024, before the formal end.",
+   "sources": [
+    {
+     "title": "Business Standard: Bajaj Finance ends tie-up with DBS and RBL",
+     "url": "https://www.business-standard.com/companies/news/bajaj-finance-exits-co-branded-credit-card-space-ends-tie-up-with-dbs-rbl-124120100416_1.html",
+     "date": "2024-12"
+    },
+    {
+     "title": "Retail Banker International: RBL and Bajaj end tie-up",
+     "url": "https://www.retailbankerinternational.com/news/rbl-bajaj-end-credit/",
+     "date": "2024-12"
+    }
+   ]
+  },
+  {
+   "bank": "AU Small Finance Bank",
+   "month": "2025-05",
+   "verdict": "possible",
+   "event_date": "2025-04-30",
+   "finding": "Its results for the year to March 2025 report much higher credit costs in cards and an 18% smaller unsecured loan book. That fits a bank choosing to slow down.",
+   "against": "No source says it stopped issuing cards.",
+   "sources": [
+    {
+     "title": "AU Small Finance Bank: results call, January to March 2025",
+     "url": "https://www.au.bank.in/pdfs/quaterly-reports/year-24/call-transcript/AU-Q4FY25-Transcript.pdf",
+     "date": "2025-04"
+    }
+   ]
+  },
+  {
+   "bank": "Federal Bank",
+   "month": "2025-06",
+   "verdict": "supported",
+   "event_date": "2025-03-31",
+   "finding": "It started issuing co-branded cards with Scapia again after a year-long halt ordered by RBI. A one-month jump fits a restart.",
+   "against": "None of the sources gives monthly card numbers for the restart.",
+   "sources": [
+    {
+     "title": "Newsminimalist, citing Economic Times: Federal Bank resumes co-branded cards",
+     "url": "https://newsminimalist.com/articles/federal-bank-resumes-co-branded-credit-cards-with-scapia-fecda0c7",
+     "date": "2025-03"
+    },
+    {
+     "title": "Live From a Lounge: Scapia relaunched in March 2025",
+     "url": "https://livefromalounge.com/?p=42617",
+     "date": "2025"
+    }
+   ]
+  },
+  {
+   "bank": "Punjab National Bank",
+   "month": "2026-02",
+   "verdict": "supported",
+   "event_date": "2025-04-30",
+   "finding": "After it launched a digital platform for cards, the bank reported adding about 5 lakh cards in nine months, taking it to around 11 lakh.",
+   "against": "The exact launch month was not in the sources found.",
+   "sources": [
+    {
+     "title": "The Pioneer: PNB on its card and cash management platforms",
+     "url": "https://dailypioneer.com/india/pnb-eyes-rs-200-crore-quarterly-profit-each-from-credit-card-cash-management-verticals",
+     "date": "2026"
+    }
+   ]
+  },
+  {
+   "bank": "SBM Bank",
+   "month": "2026-09",
+   "verdict": "possible",
+   "event_date": "2025-12-08",
+   "finding": "RBI reportedly asked OneCard’s partner banks, SBM among them, to stop issuing new OneCard cards.",
+   "against": "The stop came about four months before the cards began to fall, and it may have been lifted since.",
+   "sources": [
+    {
+     "title": "Card Insider: RBI halts new card issuance by OneCard",
+     "url": "https://cardinsider.com/blog/rbi-halts-new-card-issuance-by-onecard-over-compliance-issues/",
+     "date": "2025-12"
+    },
+    {
+     "title": "Entrackr: OneCard may restart issuance",
+     "url": "https://entrackr.com/exclusive/exclusive-onecard-may-restart-issuance-as-rbi-appoints-firm-for-unified-audit-11763898",
+     "date": "2026"
+    }
+   ]
+  },
+  {
+   "bank": "Union Bank of India",
+   "month": "2024-06",
+   "verdict": "none",
+   "event_date": null,
+   "finding": "No public explanation found. The bank’s own card policy for that year still allowed new cards.",
+   "against": "",
+   "sources": [
+    {
+     "title": "Union Bank of India: credit card policy 2024-25",
+     "url": "https://www.unionbankofindia.bank.in/pdf/Credit-Card-Policy-2024-25.pdf",
+     "date": "2024"
+    }
+   ]
+  }
+ ]
+}

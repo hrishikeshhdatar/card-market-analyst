@@ -1,0 +1,35 @@
+# Looks for a new RBI month every day. Needs no keys if RBI answers directly; otherwise add FIRECRAWL_API_KEY under Settings > Secrets.
+name: monthly
+on:
+  schedule: [{cron: "17 5 * * *"}]
+  workflow_dispatch:
+permissions: {contents: write, issues: write}
+concurrency: monthly
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - id: get
+        env: {FIRECRAWL_API_KEY: "${{ secrets.FIRECRAWL_API_KEY }}"}
+        run: |
+          set +e
+          python3 src/update.py | tee update.txt; code=${PIPESTATUS[0]}
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          git status --porcelain raw held log | grep -q . && echo "changed=yes" >> "$GITHUB_OUTPUT"
+          exit 0
+      - if: steps.get.outputs.changed == 'yes'
+        run: sh run.sh
+      - if: steps.get.outputs.changed == 'yes'
+        run: |
+          rm -f update.txt.bak; mv update.txt /tmp/update.txt
+          git config user.name "monthly job"; git config user.email "actions@users.noreply.github.com"
+          git add raw held log out site; git commit -m "RBI data: $(head -1 /tmp/update.txt)"; git push
+      - if: steps.get.outputs.code == '2' && steps.get.outputs.changed == 'yes'
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh issue create --title "RBI file held for a person" --body-file /tmp/update.txt
+      - if: steps.get.outputs.code == '1'
+        run: echo "RBI could not be reached or its page changed" && exit 1
